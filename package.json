@@ -1,0 +1,22 @@
+{
+  "name": "object-storage-reconciler",
+  "version": "1.0.0",
+  "author": "Mira Santika Sari (https://github.com/mirasantikasari)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1087.0",
+    "@elysiajs/cors": "^1.4.2",
+    "elysia": "latest",
+    "exceljs": "^4.4.0",
+    "mysql2": "^3.23.0"
+  },
+  "devDependencies": {
+    "bun-types": "latest"
+  },
+  "module": "src/index.ts"
+}
